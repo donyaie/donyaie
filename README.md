@@ -26,8 +26,18 @@ Currently, I am expanding into **AI systems**, working on integrating intelligen
 
 ### 📱 Mobile
 
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge\&logo=kotlin\&logoColor=white)
+### 📱 Mobile
+
 ![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge\&logo=android\&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge\&logo=flutter\&logoColor=white)
+![iOS](https://img.shields.io/badge/iOS-000000?style=for-the-badge\&logo=apple\&logoColor=white)
+
+### 💡 Languages
+
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge\&logo=kotlin\&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge\&logo=dart\&logoColor=white)
+![Swift](https://img.shields.io/badge/Swift-F05138?style=for-the-badge\&logo=swift\&logoColor=white)
+![Golang](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge\&logo=go\&logoColor=white)
 
 ### 🌐 Backend & AI (Learning)
 
@@ -47,12 +57,6 @@ Currently, I am expanding into **AI systems**, working on integrating intelligen
 ![Ali's GitHub stats](https://github-readme-stats.vercel.app/api?username=donyaie\&show_icons=true\&theme=radical)
 
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=donyaie\&layout=compact\&theme=radical)
-
----
-
-## 🔥 GitHub Streak
-
-![GitHub Streak](https://streak-stats.demolab.com?user=donyaie\&theme=radical)
 
 ---
 
@@ -82,4 +86,3 @@ Currently, I am expanding into **AI systems**, working on integrating intelligen
 ## ✨ Personal Note
 
 > I believe software should not only solve problems, but extend human capability.
-
