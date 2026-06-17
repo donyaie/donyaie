@@ -9,8 +9,6 @@
 
 I am a software engineer focused on **Android development**, with experience in building scalable and maintainable mobile applications.
 
-Currently, I am expanding into **AI systems**, working on integrating intelligent models into real-world applications and designing backend architectures for AI-driven products.
-
 ---
 
 ## 🧠 Current Focus
@@ -53,8 +51,6 @@ Currently, I am expanding into **AI systems**, working on integrating intelligen
 ---
 
 ## 📊 GitHub Stats
-
-![Ali's GitHub stats](https://github-readme-stats.vercel.app/api?username=donyaie\&show_icons=true\&theme=radical)
 
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=donyaie\&layout=compact\&theme=radical)
 
